@@ -1809,3 +1809,4 @@
 {"ts": "2026-12-16 14:57:02", "near": 2.163, "near_pct": -50.38, "near_ma60": 3.5, "zec": 602.21, "zec_ma60": 975.0, "alerts": ["smaNEAR", "obsvZEC"]}
 {"ts": "2026-12-16 22:32:43", "near": 2.255, "near_pct": -48.27, "near_ma60": 3.5, "zec": 646.91, "zec_ma60": 967.4, "alerts": ["smaNEAR", "obsvZEC"]}
 {"ts": "2026-12-17 02:46:03", "near": 2.284, "near_pct": -47.6, "near_ma60": 3.5, "zec": 660.03, "zec_ma60": 967.8, "alerts": ["smaNEAR", "obsvZEC"]}
+{"ts": "2026-12-17 08:58:14", "near": 2.311, "near_pct": -46.98, "near_ma60": 3.5, "zec": 657.43, "zec_ma60": 967.9, "alerts": ["smaNEAR", "obsvZEC"]}
