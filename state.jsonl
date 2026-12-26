@@ -1850,3 +1850,4 @@
 {"ts": "2026-12-25 14:57:13", "near": 2.224, "near_pct": -48.98, "near_ma60": 3.1, "zec": 802.5, "zec_ma60": 897.1, "alerts": ["smaNEAR", "obsvZEC"]}
 {"ts": "2026-12-25 20:23:42", "near": 2.22, "near_pct": -49.07, "near_ma60": 3.1, "zec": 805.52, "zec_ma60": 888.9, "alerts": ["smaNEAR", "obsvZEC"]}
 {"ts": "2026-12-26 00:10:32", "near": 2.255, "near_pct": -48.27, "near_ma60": 3.1, "zec": 809.93, "zec_ma60": 889.0, "alerts": ["smaNEAR", "obsvZEC"]}
+{"ts": "2026-12-26 05:49:20", "near": 2.277, "near_pct": -47.76, "near_ma60": 3.1, "zec": 795.66, "zec_ma60": 888.7, "alerts": ["smaNEAR", "obsvZEC"]}
