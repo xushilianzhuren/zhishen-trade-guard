@@ -1860,3 +1860,4 @@
 {"ts": "2026-12-27 18:23:43", "near": 2.245, "near_pct": -48.5, "near_ma60": 3.0, "zec": 828.08, "zec_ma60": 872.4, "alerts": ["smaNEAR", "obsvZEC"]}
 {"ts": "2026-12-27 22:27:53", "near": 2.204, "near_pct": -49.44, "near_ma60": 3.0, "zec": 804.3, "zec_ma60": 872.1, "alerts": ["smaNEAR", "obsvZEC"]}
 {"ts": "2026-12-28 02:21:57", "near": 2.197, "near_pct": -49.6, "near_ma60": 3.0, "zec": 787.53, "zec_ma60": 871.7, "alerts": ["smaNEAR", "obsvZEC"]}
+{"ts": "2026-12-28 10:00:32", "near": 2.104, "near_pct": -51.73, "near_ma60": 3.0, "zec": 781.08, "zec_ma60": 871.6, "alerts": ["smaNEAR", "obsvZEC"]}
